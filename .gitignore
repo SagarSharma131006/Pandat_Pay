@@ -1,0 +1,27 @@
+# Build & Dependency Artifacts
+backend/target/
+*.jar
+*.war
+*.class
+
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# Environment & Secrets
+.env
+.env.*
+
+# IDE & OS Files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+
+# Presentations & Unrelated Workspace Folders
+*.ppt
+*.pptx
+NewsGuard/

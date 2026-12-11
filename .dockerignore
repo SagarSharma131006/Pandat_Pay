@@ -1,0 +1,10 @@
+.git
+.gitignore
+.idea
+.vscode
+*.md
+backend/target
+backend/.flattened-pom.xml
+frontend/node_modules
+frontend/dist
+frontend/build
